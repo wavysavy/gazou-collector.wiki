@@ -1,15 +1,15 @@
 key class components
 
-HtmlRetreiver : convert site url to html file 
+* HtmlRetreiver : convert site url to html file 
  -> DynamicHtmlRetreiver
  -> FixedHtmlRetreiver
 
-HtmlSlicer : break html file into series of links
+* HtmlSlicer : break html file into series of links
  -> TitleSlicer : 
  -> ChapterSlicer
  -> PageSlicer
 
-ImgDownloader : given a link to an img, save an image to the storage
+* ImgDownloader : given a link to an img, save an image to the storage
 
 ImgDataManager : keep track of what's downloaded along with timestamps, avoid duplicates & suggest next one to download
 
