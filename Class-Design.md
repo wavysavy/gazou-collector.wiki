@@ -5,7 +5,7 @@ Key Class Components
  -> FixedHtmlRetreiver
 
 * HtmlSlicer : break html file into series of links
- * TitleSlicer : 
+ ** TitleSlicer : 
  * ChapterSlicer
  * PageSlicer
 
